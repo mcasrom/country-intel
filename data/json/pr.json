@@ -1,6 +1,6 @@
 {
  "country": "pr",
- "generated": "2026-12-03T03:03:11.203072+00:00",
+ "generated": "2026-12-04T03:06:23.165532+00:00",
  "geo": {
   "name": "Puerto Rico (US)",
   "lat": 18.23,
@@ -16,85 +16,85 @@
   },
   "corrupcion": {
    "value": "63.0",
-   "updated": "2026-12-03T03:03:11.046490+00:00",
+   "updated": "2026-12-04T03:06:23.014369+00:00",
    "source": "Transparency Intl CPI 2024",
    "year": "2014"
   },
   "coste_vida": {
    "value": "0.7830",
-   "updated": "2026-12-03T03:03:11.056467+00:00",
+   "updated": "2026-12-04T03:06:23.023544+00:00",
    "source": "World Bank via OWID (EE.UU.=1)",
    "year": "2024"
   },
   "desempleo": {
    "value": "5.639",
-   "updated": "2026-12-03T03:03:10.995112+00:00",
+   "updated": "2026-12-04T03:06:22.967968+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "edad_mediana": {
    "value": "45.3",
-   "updated": "2026-12-03T03:03:11.043790+00:00",
+   "updated": "2026-12-04T03:06:23.012036+00:00",
    "source": "UN WPP 2024 (OWID)",
    "year": "2023"
   },
   "esperanza_vida": {
    "value": "81.902",
-   "updated": "2026-12-03T03:03:10.995152+00:00",
+   "updated": "2026-12-04T03:06:22.968006+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "fertilidad": {
    "value": "0.92",
-   "updated": "2026-12-03T03:03:10.995207+00:00",
+   "updated": "2026-12-04T03:06:22.968055+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "gasto_educacion": {
    "value": "4.27101949674789",
-   "updated": "2026-12-03T03:03:10.995180+00:00",
+   "updated": "2026-12-04T03:06:22.968033+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "homicidios": {
    "value": "14.5896581532053",
-   "updated": "2026-12-03T03:03:10.995165+00:00",
+   "updated": "2026-12-04T03:06:22.968017+00:00",
    "source": "worldbank",
    "year": "2023"
   },
   "mayores": {
    "value": "24.718679022048",
-   "updated": "2026-12-03T03:03:10.995248+00:00",
+   "updated": "2026-12-04T03:06:22.968078+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "menores": {
    "value": "11.6286791330835",
-   "updated": "2026-12-03T03:03:10.995221+00:00",
+   "updated": "2026-12-04T03:06:22.968066+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "migrant_pct": {
    "value": "6.9",
-   "updated": "2026-12-03T03:03:10.995139+00:00",
+   "updated": "2026-12-04T03:06:22.967994+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "moneda": {
    "value": "USD",
-   "updated": "2026-12-03T03:03:10.995262+00:00",
+   "updated": "2026-12-04T03:06:22.968088+00:00",
    "source": "static",
    "year": ""
   },
   "net_mig": {
-   "value": "3.6099685216740185",
-   "updated": "2026-12-03T03:03:10.995125+00:00",
+   "value": "11561",
+   "updated": "2026-12-04T03:06:22.967981+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "pib": {
    "value": "126029527033.705",
-   "updated": "2026-12-03T03:03:10.995083+00:00",
+   "updated": "2026-12-04T03:06:22.967913+00:00",
    "source": "worldbank",
    "year": "2024"
   },
@@ -112,25 +112,25 @@
   },
   "region": {
    "value": "Latin America & Caribbean ",
-   "updated": "2026-12-03T03:03:10.995292+00:00",
+   "updated": "2026-12-04T03:06:22.968099+00:00",
    "source": "Banco Mundial",
    "year": ""
   },
   "renta_pc": {
    "value": "39353.2242360643",
-   "updated": "2026-12-03T03:03:10.995098+00:00",
+   "updated": "2026-12-04T03:06:22.967925+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "titulados": {
    "value": "38.6",
-   "updated": "2026-12-03T03:03:11.053589+00:00",
+   "updated": "2026-12-04T03:06:23.021178+00:00",
    "source": "UNESCO UIS (Banco Mundial) 2023",
    "year": "2020"
   },
   "urbanizacion": {
    "value": "94.2539505199436",
-   "updated": "2026-12-03T03:03:10.995194+00:00",
+   "updated": "2026-12-04T03:06:22.968043+00:00",
    "source": "worldbank",
    "year": "2024"
   }
