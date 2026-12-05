@@ -1,6 +1,6 @@
 {
  "country": "gi",
- "generated": "2026-12-04T03:06:23.087923+00:00",
+ "generated": "2026-12-05T03:17:24.871396+00:00",
  "geo": {
   "name": "Gibraltar",
   "lat": 0.0,
@@ -10,73 +10,73 @@
  "indicators": {
   "adultos": {
    "value": "64.7372168120217",
-   "updated": "2026-12-03T03:03:10.964345+00:00",
+   "updated": "2026-12-05T03:17:24.725882+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "edad_mediana": {
    "value": "38.9",
-   "updated": "2026-12-04T03:06:23.010905+00:00",
+   "updated": "2026-12-05T03:17:24.797835+00:00",
    "source": "UN WPP 2024 (OWID)",
    "year": "2023"
   },
   "esperanza_vida": {
    "value": "83.63",
-   "updated": "2026-12-04T03:06:22.944215+00:00",
+   "updated": "2026-12-05T03:17:24.725827+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "fertilidad": {
    "value": "1.885",
-   "updated": "2026-12-04T03:06:22.944239+00:00",
+   "updated": "2026-12-05T03:17:24.725853+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "mayores": {
    "value": "17.6155000127133",
-   "updated": "2026-12-04T03:06:22.944263+00:00",
+   "updated": "2026-12-05T03:17:24.725906+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "menores": {
    "value": "17.6472831752651",
-   "updated": "2026-12-04T03:06:22.944251+00:00",
+   "updated": "2026-12-05T03:17:24.725866+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "migrant_pct": {
    "value": "28.7",
-   "updated": "2026-12-04T03:06:22.944205+00:00",
+   "updated": "2026-12-05T03:17:24.725814+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "moneda": {
    "value": "GIP",
-   "updated": "2026-12-04T03:06:22.944304+00:00",
+   "updated": "2026-12-05T03:17:24.725924+00:00",
    "source": "static",
    "year": ""
   },
   "net_mig": {
-   "value": "598",
-   "updated": "2026-12-04T03:06:22.944193+00:00",
+   "value": "15.205064964784256",
+   "updated": "2026-12-05T03:17:24.725799+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "poblacion": {
    "value": "39329",
-   "updated": "2026-12-03T03:03:10.964201+00:00",
+   "updated": "2026-12-05T03:17:24.725773+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "region": {
    "value": "Europe & Central Asia",
-   "updated": "2026-12-04T03:06:22.944316+00:00",
+   "updated": "2026-12-05T03:17:24.725936+00:00",
    "source": "Banco Mundial",
    "year": ""
   },
   "urbanizacion": {
    "value": "100",
-   "updated": "2026-12-04T03:06:22.944228+00:00",
+   "updated": "2026-12-05T03:17:24.725840+00:00",
    "source": "worldbank",
    "year": "2024"
   }
