@@ -1,6 +1,6 @@
 {
  "country": "au",
- "generated": "2026-12-08T03:03:57.042982+00:00",
+ "generated": "2026-12-09T03:03:10.871732+00:00",
  "geo": {
   "name": "Australia",
   "lat": -35.282,
@@ -10,271 +10,271 @@
  "indicators": {
   "adolescentes": {
    "value": "12.4",
-   "updated": "2026-12-08T03:03:56.920234+00:00",
+   "updated": "2026-12-09T03:03:10.729938+00:00",
    "source": "seed",
    "year": ""
   },
   "adultos": {
    "value": "64.4281358227139",
-   "updated": "2026-12-08T03:03:56.920091+00:00",
+   "updated": "2026-12-09T03:03:10.729711+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "alfabetizacion": {
    "value": "99.0",
-   "updated": "2026-12-08T03:03:56.919934+00:00",
+   "updated": "2026-12-09T03:03:10.729502+00:00",
    "source": "seed",
    "year": ""
   },
   "aviones": {
    "value": "315",
-   "updated": "2026-12-08T03:03:56.920201+00:00",
+   "updated": "2026-12-09T03:03:10.729837+00:00",
    "source": "seed",
    "year": ""
   },
   "barcos": {
    "value": "61",
-   "updated": "2026-12-08T03:03:56.920212+00:00",
+   "updated": "2026-12-09T03:03:10.729902+00:00",
    "source": "seed",
    "year": ""
   },
   "cazas": {
    "value": "90",
-   "updated": "2026-12-08T03:03:56.920255+00:00",
+   "updated": "2026-12-09T03:03:10.729966+00:00",
    "source": "seed",
    "year": ""
   },
   "co2_pc": {
    "value": "14.477",
-   "updated": "2026-12-08T03:03:57.004513+00:00",
+   "updated": "2026-12-09T03:03:10.825005+00:00",
    "source": "Global Carbon Project (OWID) 2024",
    "year": "2024"
   },
   "corrupcion": {
    "value": "77.0",
-   "updated": "2026-12-08T03:03:57.012284+00:00",
+   "updated": "2026-12-09T03:03:10.831411+00:00",
    "source": "Transparency Intl CPI 2024",
    "year": "2024"
   },
   "coste_vida": {
    "value": "0.8959",
-   "updated": "2026-12-08T03:03:57.023694+00:00",
+   "updated": "2026-12-09T03:03:10.842158+00:00",
    "source": "World Bank via OWID (EE.UU.=1)",
    "year": "2024"
   },
   "defensa_pct": {
    "value": "1.9021630716",
-   "updated": "2026-12-08T03:03:56.920117+00:00",
+   "updated": "2026-12-09T03:03:10.729740+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "defensa_usd": {
    "value": "32300000000.0",
-   "updated": "2026-12-08T03:03:56.920179+00:00",
+   "updated": "2026-12-09T03:03:10.729809+00:00",
    "source": "seed",
    "year": ""
   },
   "democracia": {
    "value": "8.85",
-   "updated": "2026-12-08T03:03:57.018454+00:00",
+   "updated": "2026-12-09T03:03:10.836746+00:00",
    "source": "EIU Democracy Index 2024",
    "year": "2024"
   },
   "desempleo": {
    "value": "3.942",
-   "updated": "2026-12-08T03:03:56.919919+00:00",
+   "updated": "2026-12-09T03:03:10.729490+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "deuda_pib": {
    "value": "56",
-   "updated": "2026-12-08T03:03:56.920007+00:00",
+   "updated": "2026-12-09T03:03:10.729615+00:00",
    "source": "seed",
    "year": ""
   },
   "edad_mediana": {
    "value": "37.8",
-   "updated": "2026-12-08T03:03:57.008581+00:00",
+   "updated": "2026-12-09T03:03:10.828210+00:00",
    "source": "UN WPP 2024 (OWID)",
    "year": "2023"
   },
   "entrenadores": {
    "value": "40",
-   "updated": "2026-12-08T03:03:56.920295+00:00",
+   "updated": "2026-12-09T03:03:10.729992+00:00",
    "source": "seed",
    "year": ""
   },
   "esperanza_saludable": {
    "value": "72",
-   "updated": "2026-12-08T03:03:56.920245+00:00",
+   "updated": "2026-12-09T03:03:10.729952+00:00",
    "source": "seed",
    "year": ""
   },
   "esperanza_vida": {
    "value": "83.0512195121951",
-   "updated": "2026-12-08T03:03:56.919971+00:00",
+   "updated": "2026-12-09T03:03:10.729564+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "fertilidad": {
    "value": "1.481",
-   "updated": "2026-12-08T03:03:56.920067+00:00",
+   "updated": "2026-12-09T03:03:10.729684+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "gasto_educacion": {
    "value": "5.3",
-   "updated": "2026-12-08T03:03:56.920031+00:00",
+   "updated": "2026-12-09T03:03:10.729642+00:00",
    "source": "seed",
    "year": ""
   },
   "gasto_salud": {
    "value": "10.39852047",
-   "updated": "2026-12-08T03:03:56.920018+00:00",
+   "updated": "2026-12-09T03:03:10.729628+00:00",
    "source": "worldbank",
    "year": "2023"
   },
   "gini": {
    "value": "33",
-   "updated": "2026-12-08T03:03:56.919996+00:00",
+   "updated": "2026-12-09T03:03:10.729597+00:00",
    "source": "seed",
    "year": ""
   },
   "helicopteros": {
    "value": "100",
-   "updated": "2026-12-08T03:03:56.920306+00:00",
+   "updated": "2026-12-09T03:03:10.730005+00:00",
    "source": "seed",
    "year": ""
   },
   "homicidios": {
    "value": "0.854406035826682",
-   "updated": "2026-12-08T03:03:56.919983+00:00",
+   "updated": "2026-12-09T03:03:10.729579+00:00",
    "source": "worldbank",
    "year": "2023"
   },
   "idh": {
    "value": "0.946",
-   "updated": "2026-12-08T03:03:56.920129+00:00",
+   "updated": "2026-12-09T03:03:10.729754+00:00",
    "source": "seed",
    "year": ""
   },
   "inflacion": {
    "value": "3.16656665428797",
-   "updated": "2026-12-08T03:03:56.919903+00:00",
+   "updated": "2026-12-09T03:03:10.729474+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "internet_pct": {
    "value": "96.13140106",
-   "updated": "2026-12-08T03:03:56.920042+00:00",
+   "updated": "2026-12-09T03:03:10.729655+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "libertad_prensa": {
    "value": "73.4",
-   "updated": "2026-12-08T03:03:57.015370+00:00",
+   "updated": "2026-12-09T03:03:10.834139+00:00",
    "source": "RSF Press Freedom 2024",
    "year": "2024"
   },
   "mayores": {
    "value": "17.7300159228367",
-   "updated": "2026-12-08T03:03:56.920104+00:00",
+   "updated": "2026-12-09T03:03:10.729725+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "menores": {
    "value": "17.8418482544494",
-   "updated": "2026-12-08T03:03:56.920078+00:00",
+   "updated": "2026-12-09T03:03:10.729697+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "migrant_pct": {
    "value": "30.4",
-   "updated": "2026-12-08T03:03:56.919958+00:00",
+   "updated": "2026-12-09T03:03:10.729541+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "moneda": {
    "value": "AUD",
-   "updated": "2026-12-08T03:03:56.920141+00:00",
+   "updated": "2026-12-09T03:03:10.729767+00:00",
    "source": "seed",
    "year": ""
   },
   "net_mig": {
    "value": "5.093349389647517",
-   "updated": "2026-12-08T03:03:56.919945+00:00",
+   "updated": "2026-12-09T03:03:10.729520+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "personal": {
    "value": "58000",
-   "updated": "2026-12-08T03:03:56.920190+00:00",
+   "updated": "2026-12-09T03:03:10.729823+00:00",
    "source": "seed",
    "year": ""
   },
   "pib": {
    "value": "1757022451652.83",
-   "updated": "2026-12-08T03:03:56.919541+00:00",
+   "updated": "2026-12-09T03:03:10.729057+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "pib_ppa_pc": {
    "value": "72117.8826659555",
-   "updated": "2026-12-08T03:03:56.919568+00:00",
+   "updated": "2026-12-09T03:03:10.729077+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "poblacion": {
    "value": "27194286",
-   "updated": "2026-12-08T03:03:56.919494+00:00",
+   "updated": "2026-12-09T03:03:10.729005+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "region": {
    "value": "Oceanía",
-   "updated": "2026-12-08T03:03:56.920152+00:00",
+   "updated": "2026-12-09T03:03:10.729781+00:00",
    "source": "seed",
    "year": ""
   },
   "renta_pc": {
    "value": "64609.9865116088",
-   "updated": "2026-12-08T03:03:56.919866+00:00",
+   "updated": "2026-12-09T03:03:10.729440+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "seguridad_social": {
    "value": "18.0",
-   "updated": "2026-12-08T03:03:56.920167+00:00",
+   "updated": "2026-12-09T03:03:10.729795+00:00",
    "source": "seed",
    "year": ""
   },
   "submarinos": {
    "value": "6",
-   "updated": "2026-12-08T03:03:56.920317+00:00",
+   "updated": "2026-12-09T03:03:10.730018+00:00",
    "source": "seed",
    "year": ""
   },
   "tanques": {
    "value": "59",
-   "updated": "2026-12-08T03:03:56.920223+00:00",
+   "updated": "2026-12-09T03:03:10.729920+00:00",
    "source": "seed",
    "year": ""
   },
   "titulados": {
    "value": "47.5",
-   "updated": "2026-12-08T03:03:57.021002+00:00",
+   "updated": "2026-12-09T03:03:10.839365+00:00",
    "source": "UNESCO UIS (Banco Mundial) 2023",
    "year": "2024"
   },
   "transporte_aereo": {
    "value": "20",
-   "updated": "2026-12-08T03:03:56.920283+00:00",
+   "updated": "2026-12-09T03:03:10.729979+00:00",
    "source": "seed",
    "year": ""
   },
   "urbanizacion": {
    "value": "87.6021469990446",
-   "updated": "2026-12-08T03:03:56.920054+00:00",
+   "updated": "2026-12-09T03:03:10.729669+00:00",
    "source": "worldbank",
    "year": "2024"
   }
