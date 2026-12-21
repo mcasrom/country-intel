@@ -1,6 +1,6 @@
 {
  "country": "cl",
- "generated": "2026-12-20T03:04:54.618134+00:00",
+ "generated": "2026-12-21T03:18:11.199828+00:00",
  "geo": {
   "name": "Chile",
   "lat": -33.475,
@@ -10,175 +10,187 @@
  "indicators": {
   "adultos": {
    "value": "68.8987499804893",
-   "updated": "2026-12-20T03:04:54.475860+00:00",
+   "updated": "2026-12-21T03:18:11.056503+00:00",
+   "source": "worldbank",
+   "year": "2024"
+  },
+  "alfabetizacion": {
+   "value": "98.0100021362305",
+   "updated": "2026-12-21T03:18:11.056281+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "co2_pc": {
    "value": "3.983",
-   "updated": "2026-12-20T03:04:54.559090+00:00",
+   "updated": "2026-12-21T03:18:11.142540+00:00",
    "source": "Global Carbon Project (OWID) 2024",
    "year": "2024"
   },
   "corrupcion": {
    "value": "63.0",
-   "updated": "2026-12-20T03:04:54.563599+00:00",
+   "updated": "2026-12-21T03:18:11.149037+00:00",
    "source": "Transparency Intl CPI 2024",
    "year": "2024"
   },
   "coste_vida": {
    "value": "0.4618",
-   "updated": "2026-12-20T03:04:54.574523+00:00",
+   "updated": "2026-12-21T03:18:11.158036+00:00",
    "source": "World Bank via OWID (EE.UU.=1)",
    "year": "2024"
   },
   "defensa_pct": {
    "value": "1.6673572326",
-   "updated": "2026-12-20T03:04:54.475882+00:00",
+   "updated": "2026-12-21T03:18:11.056539+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "democracia": {
    "value": "7.83",
-   "updated": "2026-12-20T03:04:54.568994+00:00",
+   "updated": "2026-12-21T03:18:11.153742+00:00",
    "source": "EIU Democracy Index 2024",
    "year": "2024"
   },
   "desempleo": {
    "value": "8.718",
-   "updated": "2026-12-20T03:04:54.475691+00:00",
+   "updated": "2026-12-21T03:18:11.056264+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "edad_mediana": {
    "value": "36.0",
-   "updated": "2026-12-20T03:04:54.561461+00:00",
+   "updated": "2026-12-21T03:18:11.145714+00:00",
    "source": "UN WPP 2024 (OWID)",
    "year": "2023"
   },
   "esperanza_vida": {
    "value": "81.359",
-   "updated": "2026-12-20T03:04:54.475737+00:00",
+   "updated": "2026-12-21T03:18:11.056335+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "fertilidad": {
    "value": "1.14",
-   "updated": "2026-12-20T03:04:54.475839+00:00",
+   "updated": "2026-12-21T03:18:11.056457+00:00",
    "source": "worldbank",
    "year": "2024"
   },
+  "gasto_educacion": {
+   "value": "5.17462015151978",
+   "updated": "2026-12-21T03:18:11.056400+00:00",
+   "source": "worldbank",
+   "year": "2023"
+  },
   "gasto_salud": {
    "value": "10.53092575",
-   "updated": "2026-12-20T03:04:54.475795+00:00",
+   "updated": "2026-12-21T03:18:11.056386+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "gini": {
    "value": "43",
-   "updated": "2026-12-20T03:04:54.475772+00:00",
+   "updated": "2026-12-21T03:18:11.056372+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "homicidios": {
    "value": "6.34829073035101",
-   "updated": "2026-12-20T03:04:54.475761+00:00",
+   "updated": "2026-12-21T03:18:11.056353+00:00",
    "source": "worldbank",
    "year": "2023"
   },
   "idh": {
    "value": "0.855",
-   "updated": "2026-12-20T03:04:54.475903+00:00",
+   "updated": "2026-12-21T03:18:11.056573+00:00",
    "source": "PNUD 2022",
    "year": ""
   },
   "inflacion": {
    "value": "4.29764313218819",
-   "updated": "2026-12-20T03:04:54.475677+00:00",
+   "updated": "2026-12-21T03:18:11.056247+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "internet_pct": {
    "value": "95.590243",
-   "updated": "2026-12-20T03:04:54.475814+00:00",
+   "updated": "2026-12-21T03:18:11.056414+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "libertad_prensa": {
    "value": "67.3",
-   "updated": "2026-12-20T03:04:54.566279+00:00",
+   "updated": "2026-12-21T03:18:11.151892+00:00",
    "source": "RSF Press Freedom 2024",
    "year": "2024"
   },
   "mayores": {
    "value": "14.1350862568788",
-   "updated": "2026-12-20T03:04:54.475872+00:00",
+   "updated": "2026-12-21T03:18:11.056521+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "menores": {
    "value": "16.9661637626319",
-   "updated": "2026-12-20T03:04:54.475850+00:00",
+   "updated": "2026-12-21T03:18:11.056483+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "migrant_pct": {
    "value": "7.8",
-   "updated": "2026-12-20T03:04:54.475720+00:00",
+   "updated": "2026-12-21T03:18:11.056318+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "moneda": {
    "value": "CLP",
-   "updated": "2026-12-20T03:04:54.475893+00:00",
+   "updated": "2026-12-21T03:18:11.056557+00:00",
    "source": "static",
    "year": ""
   },
   "net_mig": {
    "value": "2.9505021839109595",
-   "updated": "2026-12-20T03:04:54.475705+00:00",
+   "updated": "2026-12-21T03:18:11.056301+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "pib": {
    "value": "329260633698.726",
-   "updated": "2026-12-20T03:04:54.475614+00:00",
+   "updated": "2026-12-21T03:18:11.056176+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "pib_ppa_pc": {
-   "value": "36070.892945837",
-   "updated": "2026-12-20T03:04:54.475628+00:00",
+   "value": "36070.8929458369",
+   "updated": "2026-12-21T03:18:11.056192+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "poblacion": {
    "value": "19764771",
-   "updated": "2026-12-20T03:04:54.475600+00:00",
+   "updated": "2026-12-21T03:18:11.056160+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "region": {
    "value": "Latin America & Caribbean ",
-   "updated": "2026-12-20T03:04:54.475913+00:00",
+   "updated": "2026-12-21T03:18:11.056590+00:00",
    "source": "Banco Mundial",
    "year": ""
   },
   "renta_pc": {
    "value": "16658.9652720351",
-   "updated": "2026-12-20T03:04:54.475661+00:00",
+   "updated": "2026-12-21T03:18:11.056229+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "titulados": {
    "value": "22.3",
-   "updated": "2026-12-20T03:04:54.571610+00:00",
+   "updated": "2026-12-21T03:18:11.155278+00:00",
    "source": "UNESCO UIS (Banco Mundial) 2023",
    "year": "2024"
   },
   "urbanizacion": {
    "value": "88.9950908479196",
-   "updated": "2026-12-20T03:04:54.475828+00:00",
+   "updated": "2026-12-21T03:18:11.056427+00:00",
    "source": "worldbank",
    "year": "2024"
   }
