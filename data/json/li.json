@@ -1,6 +1,6 @@
 {
  "country": "li",
- "generated": "2026-12-28T03:04:14.319397+00:00",
+ "generated": "2026-12-29T03:22:49.777109+00:00",
  "geo": {
   "name": "Liechtenstein",
   "lat": 47.1411,
@@ -10,85 +10,85 @@
  "indicators": {
   "adultos": {
    "value": "65.0112866817156",
-   "updated": "2026-12-28T03:04:14.140873+00:00",
+   "updated": "2026-12-29T03:22:49.614023+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "co2_pc": {
    "value": "3.299",
-   "updated": "2026-12-28T03:04:14.192411+00:00",
+   "updated": "2026-12-29T03:22:49.663053+00:00",
    "source": "Global Carbon Project (OWID) 2024",
    "year": "2024"
   },
   "edad_mediana": {
    "value": "44.2",
-   "updated": "2026-12-28T03:04:14.195051+00:00",
+   "updated": "2026-12-29T03:22:49.665979+00:00",
    "source": "UN WPP 2024 (OWID)",
    "year": "2023"
   },
   "esperanza_vida": {
    "value": "84.2",
-   "updated": "2026-12-28T03:04:14.140802+00:00",
+   "updated": "2026-12-29T03:22:49.613945+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "fertilidad": {
    "value": "1.37",
-   "updated": "2026-12-28T03:04:14.140849+00:00",
+   "updated": "2026-12-29T03:22:49.613988+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "gasto_salud": {
    "value": "5.71460724",
-   "updated": "2026-12-28T03:04:14.140813+00:00",
+   "updated": "2026-12-29T03:22:49.613956+00:00",
    "source": "worldbank",
    "year": "2023"
   },
   "idh": {
    "value": "0.942",
-   "updated": "2026-12-28T03:04:14.140910+00:00",
+   "updated": "2026-12-29T03:22:49.614055+00:00",
    "source": "PNUD 2022",
    "year": ""
   },
   "internet_pct": {
    "value": "98.2641983",
-   "updated": "2026-12-27T03:03:11.264700+00:00",
+   "updated": "2026-12-29T03:22:49.613966+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "libertad_prensa": {
    "value": "81.5",
-   "updated": "2026-12-28T03:04:14.199541+00:00",
+   "updated": "2026-12-29T03:22:49.670204+00:00",
    "source": "RSF Press Freedom 2024",
    "year": "2024"
   },
   "mayores": {
    "value": "20.7261098570354",
-   "updated": "2026-12-28T03:04:14.140886+00:00",
+   "updated": "2026-12-29T03:22:49.614034+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "menores": {
    "value": "14.2626034612491",
-   "updated": "2026-12-28T03:04:14.140861+00:00",
+   "updated": "2026-12-29T03:22:49.614010+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "migrant_pct": {
    "value": "69.4",
-   "updated": "2026-12-28T03:04:14.140790+00:00",
+   "updated": "2026-12-29T03:22:49.613934+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "moneda": {
    "value": "CHF",
-   "updated": "2026-12-28T03:04:14.140898+00:00",
+   "updated": "2026-12-29T03:22:49.614045+00:00",
    "source": "static",
    "year": ""
   },
   "net_mig": {
-   "value": "5.092581147561247",
-   "updated": "2026-12-28T03:04:14.140777+00:00",
+   "value": "206",
+   "updated": "2026-12-29T03:22:49.613924+00:00",
    "source": "worldbank",
    "year": "2024"
   },
@@ -106,19 +106,19 @@
   },
   "region": {
    "value": "Europe & Central Asia",
-   "updated": "2026-12-28T03:04:14.140922+00:00",
+   "updated": "2026-12-29T03:22:49.614066+00:00",
    "source": "Banco Mundial",
    "year": ""
   },
   "renta_pc": {
    "value": "220161.782660636",
-   "updated": "2026-12-28T03:04:14.140747+00:00",
+   "updated": "2026-12-29T03:22:49.613908+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "urbanizacion": {
    "value": "14.657584904886",
-   "updated": "2026-12-28T03:04:14.140825+00:00",
+   "updated": "2026-12-29T03:22:49.613977+00:00",
    "source": "worldbank",
    "year": "2024"
   }

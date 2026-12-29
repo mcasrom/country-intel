@@ -1,6 +1,6 @@
 {
  "country": "sv",
- "generated": "2026-12-28T03:04:14.389908+00:00",
+ "generated": "2026-12-29T03:22:49.828298+00:00",
  "geo": {
   "name": "El Salvador",
   "lat": 13.7034,
@@ -10,73 +10,73 @@
  "indicators": {
   "adultos": {
    "value": "67.0452603762618",
-   "updated": "2026-12-28T03:04:14.162458+00:00",
+   "updated": "2026-12-29T03:22:49.631238+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "alfabetizacion": {
    "value": "89.7699966430664",
-   "updated": "2026-12-28T03:04:14.162306+00:00",
+   "updated": "2026-12-29T03:22:49.631048+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "co2_pc": {
    "value": "1.416",
-   "updated": "2026-12-28T03:04:14.193257+00:00",
+   "updated": "2026-12-29T03:22:49.664099+00:00",
    "source": "Global Carbon Project (OWID) 2024",
    "year": "2024"
   },
   "corrupcion": {
    "value": "30.0",
-   "updated": "2026-12-28T03:04:14.198022+00:00",
+   "updated": "2026-12-29T03:22:49.668604+00:00",
    "source": "Transparency Intl CPI 2024",
    "year": "2024"
   },
   "coste_vida": {
    "value": "0.4207",
-   "updated": "2026-12-28T03:04:14.207593+00:00",
+   "updated": "2026-12-29T03:22:49.678791+00:00",
    "source": "World Bank via OWID (EE.UU.=1)",
    "year": "2024"
   },
   "defensa_pct": {
    "value": "1.3872485647",
-   "updated": "2026-12-27T03:03:11.281961+00:00",
+   "updated": "2026-12-29T03:22:49.631273+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "democracia": {
    "value": "4.61",
-   "updated": "2026-12-28T03:04:14.202828+00:00",
+   "updated": "2026-12-29T03:22:49.673433+00:00",
    "source": "EIU Democracy Index 2024",
    "year": "2024"
   },
   "desempleo": {
    "value": "3.261",
-   "updated": "2026-12-28T03:04:14.162294+00:00",
+   "updated": "2026-12-29T03:22:49.631034+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "deuda_pib": {
    "value": "107.276633162011",
-   "updated": "2026-12-28T03:04:14.162386+00:00",
+   "updated": "2026-12-29T03:22:49.631141+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "edad_mediana": {
    "value": "27.0",
-   "updated": "2026-12-28T03:04:14.195700+00:00",
+   "updated": "2026-12-29T03:22:49.666476+00:00",
    "source": "UN WPP 2024 (OWID)",
    "year": "2023"
   },
   "esperanza_vida": {
    "value": "72.302",
-   "updated": "2026-12-28T03:04:14.162364+00:00",
+   "updated": "2026-12-29T03:22:49.631113+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "fertilidad": {
    "value": "1.768",
-   "updated": "2026-12-28T03:04:14.162435+00:00",
+   "updated": "2026-12-29T03:22:49.631205+00:00",
    "source": "worldbank",
    "year": "2024"
   },
@@ -88,67 +88,67 @@
   },
   "gasto_salud": {
    "value": "9.28738594",
-   "updated": "2026-12-28T03:04:14.162399+00:00",
+   "updated": "2026-12-29T03:22:49.631155+00:00",
    "source": "worldbank",
    "year": "2023"
   },
   "gini": {
    "value": "39.8",
-   "updated": "2026-12-28T03:04:14.162375+00:00",
+   "updated": "2026-12-29T03:22:49.631127+00:00",
    "source": "worldbank",
    "year": "2023"
   },
   "idh": {
    "value": "0.674",
-   "updated": "2026-12-28T03:04:14.162514+00:00",
+   "updated": "2026-12-29T03:22:49.631325+00:00",
    "source": "PNUD 2022",
    "year": ""
   },
   "inflacion": {
    "value": "0.853782292567288",
-   "updated": "2026-12-28T03:04:14.162281+00:00",
+   "updated": "2026-12-29T03:22:49.631019+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "internet_pct": {
    "value": "66.47769928",
-   "updated": "2026-12-27T03:03:11.281861+00:00",
+   "updated": "2026-12-29T03:22:49.631173+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "libertad_prensa": {
    "value": "44.0",
-   "updated": "2026-12-28T03:04:14.200395+00:00",
+   "updated": "2026-12-29T03:22:49.671095+00:00",
    "source": "RSF Press Freedom 2024",
    "year": "2024"
   },
   "mayores": {
    "value": "8.14861585944133",
-   "updated": "2026-12-28T03:04:14.162470+00:00",
+   "updated": "2026-12-29T03:22:49.631255+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "menores": {
    "value": "24.8061237642969",
-   "updated": "2026-12-28T03:04:14.162446+00:00",
+   "updated": "2026-12-29T03:22:49.631219+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "migrant_pct": {
    "value": "0.7",
-   "updated": "2026-12-28T03:04:14.162352+00:00",
+   "updated": "2026-12-29T03:22:49.631099+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "moneda": {
    "value": "USD",
-   "updated": "2026-12-28T03:04:14.162482+00:00",
+   "updated": "2026-12-29T03:22:49.631284+00:00",
    "source": "static",
    "year": ""
   },
   "net_mig": {
    "value": "-3.6448874308497703",
-   "updated": "2026-12-28T03:04:14.162339+00:00",
+   "updated": "2026-12-29T03:22:49.631083+00:00",
    "source": "worldbank",
    "year": "2024"
   },
@@ -160,37 +160,37 @@
   },
   "pib_ppa_pc": {
    "value": "13258.1805069986",
-   "updated": "2026-12-28T03:04:14.162222+00:00",
+   "updated": "2026-12-29T03:22:49.630974+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "poblacion": {
    "value": "6338193",
-   "updated": "2026-12-28T03:04:14.162193+00:00",
+   "updated": "2026-12-29T03:22:49.630956+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "region": {
    "value": "Latin America & Caribbean ",
-   "updated": "2026-12-28T03:04:14.162526+00:00",
+   "updated": "2026-12-29T03:22:49.631339+00:00",
    "source": "Banco Mundial",
    "year": ""
   },
   "renta_pc": {
    "value": "5503.10317151907",
-   "updated": "2026-12-28T03:04:14.162268+00:00",
+   "updated": "2026-12-29T03:22:49.631003+00:00",
    "source": "worldbank",
    "year": "2024"
   },
   "titulados": {
    "value": "8.5",
-   "updated": "2026-12-28T03:04:14.205185+00:00",
+   "updated": "2026-12-29T03:22:49.675990+00:00",
    "source": "UNESCO UIS (Banco Mundial) 2023",
    "year": "2023"
   },
   "urbanizacion": {
    "value": "75.0674905102199",
-   "updated": "2026-12-28T03:04:14.162422+00:00",
+   "updated": "2026-12-29T03:22:49.631187+00:00",
    "source": "worldbank",
    "year": "2024"
   }
